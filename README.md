@@ -9,7 +9,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=FF0055&center=true&vCenter=true&width=600&lines=Welcome+to+Alpha+Codex+Terminal;Advance+ASCII+Art+%26+Visual+Banner;Smart+Command+Finder+%26+Usage+Timer;Auto-Update+Ready+for+Termux+%26+Linux" alt="Typing Animation" />
 </a>
 
-<br/>
+<div align="center">
+  <br/>
 
 <!-- Main Showcase Banner -->
 <img src="https://files.catbox.moe/hgsx4b.jpg" width="520" alt="Alpha Codex Banner" />
