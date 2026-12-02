@@ -12,7 +12,7 @@
 <br/>
 
 <!-- Main Showcase Banner -->
-<img src="https://graph.org/file/495ca6e1b7ff4548768b0-8e12ca509c80c5eadd.jpg" width="520" alt="Alpha Codex Banner" />
+<img src="https://files.catbox.moe/hgsx4b.jpg" width="520" alt="Alpha Codex Banner" />
 
 <br/><br/>
 
