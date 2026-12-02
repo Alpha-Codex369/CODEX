@@ -15,18 +15,20 @@
 
 <br/><br/>
 
-<!-- Dynamic GitHub & Platform Badges -->
+<!-- Live Telemetry & Stats Badges -->
 <p>
-  <img src="https://img.shields.io/github/stars/Alpha-Codex369/CODEX?style=for-the-badge&logo=github&color=ff0055&labelColor=1a1a2e" alt="GitHub Stars" />
-  <img src="https://img.shields.io/github/forks/Alpha-Codex369/CODEX?style=for-the-badge&logo=git&color=00d2ff&labelColor=1a1a2e" alt="GitHub Forks" />
-  <img src="https://img.shields.io/github/repo-size/Alpha-Codex369/CODEX?style=for-the-badge&logo=files&color=8a2be2&labelColor=1a1a2e" alt="Repo Size" />
+  <img src="https://komarev.com/ghpvc/?username=Alpha-Codex369-CODEX&label=VISITORS&color=00f5d4&style=for-the-badge" alt="Visitors" />
+  <img src="https://img.shields.io/github/stars/Alpha-Codex369/CODEX?style=for-the-badge&logo=github&color=ff007f&labelColor=0d1117" alt="Stars" />
+  <img src="https://img.shields.io/github/forks/Alpha-Codex369/CODEX?style=for-the-badge&logo=git&color=7c3aed&labelColor=0d1117" alt="Forks" />
+  <img src="https://img.shields.io/github/last-commit/Alpha-Codex369/CODEX?style=for-the-badge&logo=clockify&color=00d2ff&labelColor=0d1117" alt="Last Commit" />
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Termux-Supported-00C853?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=1a1a2e" alt="Termux" />
-  <img src="https://img.shields.io/badge/Linux-Supported-FCC624?style=for-the-badge&logo=linux&logoColor=black&labelColor=1a1a2e" alt="Linux" />
+  <img src="https://img.shields.io/badge/TERMUX-SUPPORTED-00F5D4?style=for-the-badge&logo=gnubash&logoColor=0d1117&labelColor=0d1117" alt="Termux" />
+  <img src="https://img.shields.io/badge/LINUX-SUPPORTED-FF007F?style=for-the-badge&logo=linux&logoColor=white&labelColor=0d1117" alt="Linux" />
+  <img src="https://img.shields.io/github/repo-size/Alpha-Codex369/CODEX?style=for-the-badge&logo=files&color=facc15&labelColor=0d1117" alt="Repo Size" />
   <a href="https://t.me/alphacodex369">
-    <img src="https://img.shields.io/badge/Telegram-Main%20Channel-ff0055?style=for-the-badge&logo=telegram&logoColor=white&labelColor=1a1a2e" alt="Telegram Channel" />
+    <img src="https://img.shields.io/badge/TELEGRAM-ALPHA%20CODEX-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117" alt="Telegram" />
   </a>
 </p>
 
@@ -35,7 +37,6 @@
 <!-- Neon Gradient Divider -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:ff0055,100:0f0c29&height=3" width="100%" />
 
-<div align="center">
 
 ```text
 
