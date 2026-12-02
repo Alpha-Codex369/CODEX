@@ -1,7 +1,43 @@
+<div align="center">
 
-<h2 align="center"> <img src="https://graph.org/file/495ca6e1b7ff4548768b0-8e12ca509c80c5eadd.jpg" width="470" /> </h2>
+<!-- Animated Wave Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:ff0055&height=210&section=header&text=ALPHA%20CODEX&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Advanced%20Terminal%20UI%20%26%20Banner%20Toolkit&descAlignY=62&descSize=18" width="100%" />
 
-```
+<!-- Animated Typing SVG -->
+<a href="https://github.com/Alpha-Codex369/CODEX">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=FF0055&center=true&vCenter=true&width=600&lines=Welcome+to+Alpha+Codex+Terminal;Advance+ASCII+Art+%26+Visual+Banner;Smart+Command+Finder+%26+Usage+Timer;Auto-Update+Ready+for+Termux+%26+Linux" alt="Typing Animation" />
+</a>
+
+<br/>
+
+<!-- Main Showcase Banner -->
+<img src="https://graph.org/file/495ca6e1b7ff4548768b0-8e12ca509c80c5eadd.jpg" width="520" alt="Alpha Codex Banner" />
+
+<br/><br/>
+
+<!-- Dynamic GitHub & Platform Badges -->
+<p>
+  <img src="https://img.shields.io/github/stars/Alpha-Codex369/CODEX?style=for-the-badge&logo=github&color=ff0055&labelColor=1a1a2e" alt="GitHub Stars" />
+  <img src="https://img.shields.io/github/forks/Alpha-Codex369/CODEX?style=for-the-badge&logo=git&color=00d2ff&labelColor=1a1a2e" alt="GitHub Forks" />
+  <img src="https://img.shields.io/github/repo-size/Alpha-Codex369/CODEX?style=for-the-badge&logo=files&color=8a2be2&labelColor=1a1a2e" alt="Repo Size" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Termux-Supported-00C853?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=1a1a2e" alt="Termux" />
+  <img src="https://img.shields.io/badge/Linux-Supported-FCC624?style=for-the-badge&logo=linux&logoColor=black&labelColor=1a1a2e" alt="Linux" />
+  <a href="https://t.me/alphacodex369">
+    <img src="https://img.shields.io/badge/Telegram-Main%20Channel-ff0055?style=for-the-badge&logo=telegram&logoColor=white&labelColor=1a1a2e" alt="Telegram Channel" />
+  </a>
+</p>
+
+</div>
+
+<!-- Neon Gradient Divider -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:ff0055,100:0f0c29&height=3" width="100%" />
+
+<div align="center">
+
+```text
 ┏━━┓╋╋╋┏┓╋╋╋┏━┓╋╋┏┓
 ┃┏┓┣┓┏━┫┗┳━━┫┏╋━┳┛┣━┳┳┓
 ┃┣┫┃┗┫╋┃┃┣━━┫┗┫╋┃╋┃┻╋┃┫
@@ -9,63 +45,98 @@
 ╋╋╋╋╋┗┛
 ```
 
-  [![Telegram2](https://img.shields.io/badge/TELEGRAM-CHANNEL-red?style=for-the-badge&logo=telegram)](https://t.me/alphacodex369)
+</div>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:ff0055,100:0f0c29&height=3" width="100%" />
 
-## 🔮 FEATURES:
+## 🔮 Key Features
 
-- **`Advance Command found`**
-- **`Advance Exit terminal`**
-- **`Clear Terminal Visual Banner`**
-- **`Auto Update Banner`**
-- **`Advance ASCII ART`**
-- **`Usage Timer`**
-- **`Etc...`**
----
+| Feature | Description |
+| :--- | :--- |
+| ⚡ **Advance Command Found** | Smart command detection for faster terminal workflow |
+| 🚪 **Advance Exit Terminal** | Clean and stylish custom terminal exit experience |
+| 🎨 **Clear Terminal Visual Banner** | High-contrast, distraction-free visual UI on launch |
+| 🔄 **Auto Update Banner** | Keeps your Codex banner and tools up to date automatically |
+| 🖋️ **Advance ASCII Art** | Sharp, modern ASCII styling built directly into the shell |
+| ⏱️ **Usage Timer** | Tracks your active terminal session time automatically |
+| 🧩 **More Built-in Utilities** | Lightweight extras designed for daily Termux & Linux use |
 
-## 🧪 NAME & CMD:
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:ff0055,100:0f0c29&height=3" width="100%" />
 
-- **Help Menu:** | `help`
-- **Codex Chat:** | `chat`
-- **Restore Terminal:** | `unstall`
-- **Change Name:** | `bname`
-- **Update Banner:** | `update`
-- **Report Dev:** | `dev` | `report`
----
+## 🧪 Commands Reference
 
+| Feature Name | Command | Action |
+| :--- | :---: | :--- |
+| **Help Menu** | `help` | Opens the full Codex help dashboard |
+| **Codex Chat** | `chat` | Launches the built-in Codex Chat interface |
+| **Restore Terminal** | `unstall` | Removes the banner and restores default shell |
+| **Change Name** | `bname` | Customizes the display name on your banner |
+| **Update Banner** | `update` | Pulls the latest version of CODEX |
+| **Report Dev** | `dev` / `report` | Sends feedback or bug reports to the developer |
 
-## 📱 INSTALL WITH TERMUX :
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:ff0055,100:0f0c29&height=3" width="100%" />
+
+## 🚀 Installation
+
+### 📱 Install on Termux
 
 ```bash
-pkg update -y && pkg upgrade -y -o Dpkg::Options::="--force-confold" && for p in curl git ncurses-utils jq python; do command -v $p >/dev/null 2>&1 || pkg install -y $p; done && git clone https://github.com/Alpha-Codex369/CODEX.git && cd CODEX/ && chmod +x * && bash install.sh
+pkg update -y && pkg upgrade -y -o Dpkg::Options::="--force-confold" && for p in curl git ncurses-utils jq python; do command -v $p >/dev/null 2>&1 \vert{}\vert{} pkg install -y$p; done && git clone [https://github.com/Alpha-Codex369/CODEX.git](https://github.com/Alpha-Codex369/CODEX.git) && cd CODEX/ && chmod +x * && bash install.sh
 ```
----
 
-### 🐧 INSTALL WITH LINUX:
+### 🐧 Install on Linux (Debian / Ubuntu / Kali)
 
 ```bash
-sudo apt update -y && sudo apt upgrade -y && for p in curl git ncurses-utils jq python; do command -v $p >/dev/null 2>&1 || sudo apt-get install -y $p; done && git clone https://github.com/Alpha-Codex369/CODEX.git && cd CODEX/ && chmod +x * && bash install.sh
+sudo apt update -y && sudo apt upgrade -y && for p in curl git ncurses-utils jq python; do command -v $p >/dev/null 2>&1 \vert{}\vert{} sudo apt-get install -y$p; done && git clone [https://github.com/Alpha-Codex369/CODEX.git](https://github.com/Alpha-Codex369/CODEX.git) && cd CODEX/ && chmod +x * && bash install.sh
 ```
----
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:ff0055,100:0f0c29&height=3" width="100%" />
 
-## ✨️ HELP MENU
+## ✨ Quick Start & Usage
+
+Installation complete hoye gele terminal restart koro, tarpor help menu open korar jonno run koro:
 
 ```bash
 help
 ```
----
 
-<details id="missing-code-coverage">
+<details>
+<summary><b>📂 Click to expand: How to use CODEX Banner Tools</b></summary>
 
-  <summary>USE TOOL</summary>
+<br/>
 
-##### How to use CODEX Banner tools
-
-```bash
-
-```
+1. **Open Help Menu** to view all available modules:
+   ```bash
+   help
+   ```
+2. **Customize your Banner Name** anytime:
+   ```bash
+   bname
+   ```
+3. **Keep your setup updated** with one command:
+   ```bash
+   update
+   ```
+4. **Restore your default terminal** if needed:
+   ```bash
+   unstall
+   ```
 
 </details>
 
-  [![Telegram1](https://img.shields.io/badge/TELEGRAM-CHANNEL-red?style=for-the-badge&logo=telegram)](https://t.me/Termuxcodex)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:ff0055,100:0f0c29&height=3" width="100%" />
+
+## 🌐 Community & Support
+
+<div align="center">
+
+[![Alpha Codex Telegram](https://img.shields.io/badge/ALPHA%20CODEX-TELEGRAM%20CHANNEL-ff0055?style=for-the-badge&logo=telegram&logoColor=white&labelColor=1a1a2e)](https://t.me/alphacodex369)
+&nbsp;
+[![Termux Codex Telegram](https://img.shields.io/badge/TERMUX%20CODEX-TELEGRAM%20CHANNEL-0088cc?style=for-the-badge&logo=telegram&logoColor=white&labelColor=1a1a2e)](https://t.me/Termuxcodex)
+
+<br/><br/>
+
+<!-- Animated Wave Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0055,50:302b63,100:0f0c29&height=120&section=footer&text=Made%20by%20Alpha%20Codex%20369&fontSize=18&fontColor=ffffff&fontAlignY=72" width="100%" />
+
+</div>
