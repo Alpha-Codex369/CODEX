@@ -137,7 +137,8 @@ help
 
 <br/><br/>
 
-<!-- Animated Wave Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0055,50:302b63,100:0f0c29&height=120&section=footer&text=Made%20by%20Alpha%20Codex%20369&fontSize=18&fontColor=ffffff&fontAlignY=72" width="100%" />
+<!-- Animated Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5d4,35:ff007f,70:3b0764,100:0d1117&height=130&section=footer&text=MADE%20BY%20ALPHA%20CODEX%20&fontSize=18&fontColor=ffffff&animation=twinkling&fontAlignY=74" width="100%" />
+
 
 </div>
